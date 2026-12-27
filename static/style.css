@@ -1,0 +1,249 @@
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body{
+    background-image: url('Pastel Lavender Wave Abstract Background.png');
+    background-size: cover;
+    background-position: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100%;
+}
+
+/*home page*/
+.nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: #4c2885;
+    align-items: center;
+    padding: 10px 50px 10px 50px;
+} 
+.nav .logo{
+    font-size: 25px;
+    font-weight: bolder;
+    color: white;
+}
+.nav .menu{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 15px;
+    list-style-type: none; 
+    width: 30%;
+    font-size: 20px;
+    color: white;font-weight: bolder;
+}
+
+.menu li a{
+    text-decoration: none;
+    list-style-type:none;
+    color: inherit;
+}
+
+
+#home{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 80px;
+    padding-right: 80px;
+}
+
+#home .left .home_heading{
+    font-size: 80px;
+    font-weight: bolder;
+}
+
+#home .left .one{
+    color: #4c2885;
+}
+#home .left .two{
+    color: #373580;
+}
+
+
+#home .left .home_sub{
+    font-size: 20px;
+    color: black;
+    font-weight: bold;
+}
+
+
+/* ragister page */
+
+/* Register Page */
+/* 
+.ragis_con{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.ragis_con h1{
+    color: #4c2885;
+    font-size: 50px;
+}
+
+.ragis_con form{
+    width: 350px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+.ragis_con form input:not([type="radio"]){
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #4c2885;
+    border-radius: 8px;
+}
+
+.ragis_con form button{
+    background-color: #4c2885;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.ragis_con form a{
+    color: #4c2885;
+    text-align: center;
+    text-decoration: none;
+} */
+
+
+.ragis_con{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.ragis_con #Ragister_form{
+    width: 350px;
+    padding: 30px;
+    border-radius:15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+}
+.ragis_con .ragister_heading{
+    font-size: 40px;
+    font-weight: bolder;
+    color: #4c2885;
+}
+.ragis_con #Ragister_form input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box; /* Keeps padding from breaking the width */
+  transition: border-color 0.2s ease;
+}
+
+.ragis_con #Ragister_form .gender{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    font-weight: bolder;
+    margin-bottom: 12px;
+}
+
+.ragis_con #Ragister_form button{
+    width: 100%;
+    background-color: #4c2885;
+    border-radius: 6px;
+    color: white;
+    padding: 12px 10px;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+
+/* Login page */
+.login_container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.login_container .login_heading{
+    font-size: 30px;
+    font-weight: bolder;
+    color: #4c2885;
+    text-align: center;
+}
+
+.login_form{
+    background-color: white;
+    width: 350px;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.login_container .login_form button{
+    width: 100%;
+    background-color: #4c2885;
+    border-radius: 6px;
+    color: white;
+    padding: 12px 10px;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+/* Multicontent */
+.multi_heading{
+    text-align: center;
+    font-size: 40px;
+    font-weight: bolder;
+    color: black;
+}
+
+.multi_subheading{
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    color: black;
+}
+
+
+
+.st-success {
+    background-color: #dff0d8; /* Light green background (Streamlit light theme uses rgba(33, 195, 84, 0.1)) */
+    background-color: rgba(33, 195, 84, 0.1);
+    color: #177233;            /* Dark green text */
+    padding: 1rem;             /* Inner spacing */
+    border-radius: 0.5rem;     /* Rounded corners */
+    font-family: "Source Sans Pro", sans-serif;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;              /* Space between icon and text */
+  }
